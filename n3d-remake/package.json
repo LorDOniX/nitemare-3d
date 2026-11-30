@@ -1,0 +1,22 @@
+{
+  "name": "nitemare3d-remake",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Přepis hry Nitemare 3D (1994) do prohlížeče: Vite + TypeScript + Three.js. Vyžaduje originální herní data.",
+  "scripts": {
+    "setup-data": "node tools/copy-data.mjs ../dos-game",
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "three": "^0.187.0"
+  },
+  "devDependencies": {
+    "@types/three": "^0.187.0",
+    "typescript": "^6.0.0",
+    "vite": "^8.0.0"
+  }
+}

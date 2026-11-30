@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nitemare 3D – remake (Vite + Three.js)</title>
+  <style>
+    html, body { margin: 0; height: 100%; background: #000; overflow: hidden; color: #ddd; font: 14px system-ui, sans-serif; }
+    #screen { position: absolute; left: 50%; top: 50%; transform: translate(-50%, -50%); background: #000; }
+    #screen canvas { position: absolute; display: block; }
+    #view { image-rendering: pixelated; }
+    #hud { left: 0; top: 0; width: 100%; height: 100%; image-rendering: pixelated; pointer-events: none; }
+    #loading { position: absolute; inset: 0; display: grid; place-items: center; font: 16px monospace; color: #e0a040; text-align: center; white-space: pre-line; padding: 2em; }
+  </style>
+</head>
+<body>
+  <div id="screen">
+    <canvas id="view"></canvas>
+    <canvas id="hud"></canvas>
+    <div id="loading">Načítám originální data Nitemare 3D…</div>
+  </div>
+  <script type="module" src="/src/main.ts"></script>
+</body>
+</html>
