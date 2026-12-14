@@ -3,3 +3,6 @@ refs/
 re/
 video-dos.mov
 n3d-export/
+
+# macOS Finder
+.DS_Store
